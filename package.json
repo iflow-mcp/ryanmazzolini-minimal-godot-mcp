@@ -1,11 +1,11 @@
 {
-  "name": "@ryanmazzolini/minimal-godot-mcp",
+  "name": "@iflow-mcp/ryanmazzolini-minimal-godot-mcp",
   "version": "0.1.6",
   "description": "Minimal MCP server for real-time GDScript syntax validation via Godot LSP",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "minimal-godot-mcp": "./dist/index.js"
+    "iflow-mcp-ryanmazzolini-minimal-godot-mcp": "./dist/index.js"
   },
   "files": [
     "dist",
